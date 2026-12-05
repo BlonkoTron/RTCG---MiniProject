@@ -483,7 +483,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3aceeebe725121546867a7db79a29e7a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RayCasting
-  numRaycasts: 10
+  numRaycasts: 0
 --- !u!114 &672605744
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -605,7 +605,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 50
+  m_Intensity: 4
   m_Range: 50
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
